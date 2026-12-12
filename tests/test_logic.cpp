@@ -69,7 +69,7 @@ void TestSnakeLogic::testEatFood() {
     m_logic->setFoodPosition(QPoint(6, 5)); // выставляем яблоко прямо перед лицом змейки
     int initialLength = m_logic->getSnakeBody().size(); // фиксируем исходную длину
     m_logic->step(); // шаг вперед на (6, 5)
-    QCOMPARE(m_logic->getScore(), 1); // проверяем, что счет увеличился на 1
+    QCOMPARE(m_logic->getScore(), 10); // проверяем, что счет увеличился на 1
     QCOMPARE(m_logic->getSnakeBody().size(), initialLength + 1); // длина должна увеличиться на 1
     QVERIFY(m_logic->getFoodPosition() != QPoint(6, 5)); // еда должна переместиться в новую позицию
     delete m_logic;

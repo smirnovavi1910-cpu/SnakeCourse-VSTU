@@ -68,7 +68,7 @@ void SnakeLogic::step() {
     m_snake.prepend(newHead);
     //проверка поедания яблока
     if (newHead == m_food){
-        m_score += 1;
+        m_score += 10;
         spawnFood();
     } else {
         m_snake.removeLast();//не сьели - удалить последний сегмент хвостовой сохраняя длину
